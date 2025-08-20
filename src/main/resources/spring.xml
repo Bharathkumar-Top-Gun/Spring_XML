@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+
+<!--    <bean id="alien" class="com.TopGun.Alien" scope="prototype">-->
+
+<!--    </bean>-->
+    <bean id="alien" class="com.TopGun.Alien" autowire="byType">
+<!--        <property name="age" value="21"></property>-->
+        <!-- using property we can assign the value to variable using setter method -->
+<!--        <property name="laptop" ref="lap"> </property>-->
+<!--        <constructor-arg name="age" value="21" />-->
+<!--        <constructor-arg name="laptop" ref="lap" />-->
+        <!-- constructor arg is used to call and assign values to constructor with argument -->
+        <!-- ref name should be same as the id name of the class that we want to refer -->
+    </bean>
+
+    <bean id="com" class="com.TopGun.Laptop" primary="true">
+
+    </bean>
+    <bean id="com1" class="com.TopGun.Desktop" primary="false">
+
+    </bean>
+
+<!-- scope is used for creating new obj using same id whenever getBean method is called, obj will be created only when getBean is called not when spring.xml is loaded while using scope -->
+
+<!--    <bean id="alien1" class="com.TopGun.Alien">-->
+
+<!--    </bean>-->
+    <!-- objects will be created whenever we mention class in bean tag -->
+
+
+</beans>
+
